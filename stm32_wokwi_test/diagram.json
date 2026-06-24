@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "author": "flash_swl test",
+    "editor": "wokwi",
+    "parts": [
+        {
+            "type": "board-stm32-bluepill",
+            "id": "board",
+            "top": 0,
+            "left": 0,
+            "attrs": {}
+        }
+    ],
+    "connections": [
+        ["board:A9", "$serialMonitor:RX", "", []],
+        ["board:A10", "$serialMonitor:TX", "", []]
+    ],
+    "serialMonitor": {
+        "display": "always"
+    },
+    "dependencies": {}
+}

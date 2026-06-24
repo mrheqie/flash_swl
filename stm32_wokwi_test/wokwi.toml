@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = "flash_swl_wokwi.elf"
+elf = "flash_swl_wokwi.elf"

@@ -1,0 +1,43 @@
+# ===== Compiled output =====
+*.o
+*.obj
+*.elf
+*.elf.map
+*.hex
+*.bin
+*.out
+
+# ===== Linker map & listing =====
+*.map
+*.lst
+*.listing
+
+# ===== Debug =====
+*.gdb
+*.dbg
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ===== Build artifacts =====
+build/
+dist/
+obj/
+Debug/
+Release/
+
+# ===== Dependencies (if any) =====
+node_modules/
+
+# ===== Temporary =====
+*.tmp
+*.temp
+*.bak
+
+# ===== Wokwi local config (keep in repo if sharing simulation) =====
+# wokwi.toml — intentionally NOT ignored (required for Wokwi simulation)
